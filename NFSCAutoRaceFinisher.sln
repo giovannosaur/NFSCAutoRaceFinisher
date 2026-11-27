@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "NFSCAutoRaceFinisher", "NFSCAutoRaceFinisher\NFSCAutoRaceFinisher.vcxproj", "{F2A03F92-B119-45E0-BE64-80E822EA1263}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2A03F92-B119-45E0-BE64-80E822EA1263}.Debug|x86.ActiveCfg = Debug|Win32
+		{F2A03F92-B119-45E0-BE64-80E822EA1263}.Debug|x86.Build.0 = Debug|Win32
+		{F2A03F92-B119-45E0-BE64-80E822EA1263}.Release|x86.ActiveCfg = Release|Win32
+		{F2A03F92-B119-45E0-BE64-80E822EA1263}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4A411FF1-FFCD-4CCF-8345-B8C50045C5B6}
+	EndGlobalSection
+EndGlobal
